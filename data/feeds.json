@@ -1,0 +1,52 @@
+[
+  {
+    "id": "defiscan",
+    "name": "DeFiScan",
+    "focus": "Decentralization maturity: keys, upgrades, and admin powers.",
+    "type": "Rating",
+    "access": "Public web source; automation feasibility to verify."
+  },
+  {
+    "id": "curatorwatch",
+    "name": "CuratorWatch",
+    "focus": "Vault-level risk monitoring for Morpho curators.",
+    "type": "Dashboard",
+    "access": "Public dashboard; API availability to verify."
+  },
+  {
+    "id": "blockanalitica",
+    "name": "BlockAnalitica",
+    "focus": "On-chain lending risk dashboards: liquidations, collateral health, exposure.",
+    "type": "Dashboard",
+    "access": "Public dashboards; machine-readable paths to verify."
+  },
+  {
+    "id": "defipunkd",
+    "name": "DeFiPunk'd",
+    "focus": "Multi-dimension risk registry across control, exit, autonomy, access, verifiability.",
+    "type": "Rating",
+    "access": "Public source; methodology and coverage to verify."
+  },
+  {
+    "id": "pharos",
+    "name": "Pharos",
+    "focus": "Real-time risk monitoring and alerts for live protocol risk events.",
+    "type": "Monitoring",
+    "access": "Coverage and public data access to verify."
+  },
+  {
+    "id": "llamarisk",
+    "name": "LlamaRisk",
+    "focus": "Protocol risk research and parameter recommendations.",
+    "type": "Research",
+    "access": "Public research posts and reports; structured extraction to design."
+  },
+  {
+    "id": "credora",
+    "name": "Credora",
+    "focus": "Institutional credit risk ratings for DeFi protocols and borrowers.",
+    "type": "Rating",
+    "access": "Public/private split to verify with provider."
+  }
+]
+

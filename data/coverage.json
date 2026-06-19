@@ -1,0 +1,31 @@
+[
+  {"protocol_id": "aave", "feed_id": "defiscan", "state": "covered", "verbatim": "Covered by provider; exact rating text must be imported verbatim in production.", "provenance": "prototype placeholder"},
+  {"protocol_id": "aave", "feed_id": "blockanalitica", "state": "covered", "verbatim": "Covered by provider dashboards; production build should link to exact market pages.", "provenance": "prototype placeholder"},
+  {"protocol_id": "aave", "feed_id": "llamarisk", "state": "covered", "verbatim": "Relevant research/parameter coverage expected; production build imports exact public text.", "provenance": "prototype placeholder"},
+  {"protocol_id": "aave", "feed_id": "credora", "state": "partial", "verbatim": "Coverage to verify; may be borrower/market specific.", "provenance": "prototype placeholder"},
+
+  {"protocol_id": "spark", "feed_id": "blockanalitica", "state": "covered", "verbatim": "Spark risk dashboards expected; production build links exact dashboard.", "provenance": "prototype placeholder"},
+  {"protocol_id": "spark", "feed_id": "llamarisk", "state": "covered", "verbatim": "Research coverage expected; production build imports exact public report references.", "provenance": "prototype placeholder"},
+  {"protocol_id": "spark", "feed_id": "defiscan", "state": "partial", "verbatim": "Decentralization/control coverage to verify.", "provenance": "prototype placeholder"},
+
+  {"protocol_id": "morpho", "feed_id": "curatorwatch", "state": "covered", "verbatim": "Covered by vault/curator monitoring focus.", "provenance": "prototype placeholder"},
+  {"protocol_id": "morpho", "feed_id": "llamarisk", "state": "partial", "verbatim": "Research coverage to verify by vault/market.", "provenance": "prototype placeholder"},
+  {"protocol_id": "morpho", "feed_id": "blockanalitica", "state": "partial", "verbatim": "Market coverage to verify.", "provenance": "prototype placeholder"},
+
+  {"protocol_id": "euler", "feed_id": "defiscan", "state": "partial", "verbatim": "Control/decentralization coverage to verify.", "provenance": "prototype placeholder"},
+  {"protocol_id": "euler", "feed_id": "llamarisk", "state": "partial", "verbatim": "Research coverage to verify.", "provenance": "prototype placeholder"},
+
+  {"protocol_id": "uniswap", "feed_id": "defiscan", "state": "partial", "verbatim": "Control/decentralization coverage to verify across v3/v4/UniswapX.", "provenance": "prototype placeholder"},
+  {"protocol_id": "uniswap", "feed_id": "defipunkd", "state": "partial", "verbatim": "Coverage to verify.", "provenance": "prototype placeholder"},
+
+  {"protocol_id": "curve", "feed_id": "defiscan", "state": "partial", "verbatim": "Control/decentralization coverage to verify.", "provenance": "prototype placeholder"},
+  {"protocol_id": "curve", "feed_id": "llamarisk", "state": "covered", "verbatim": "Research coverage expected; production build imports exact public text.", "provenance": "prototype placeholder"},
+
+  {"protocol_id": "lido", "feed_id": "defiscan", "state": "covered", "verbatim": "Decentralization/control coverage expected; production build imports exact page text.", "provenance": "prototype placeholder"},
+  {"protocol_id": "lido", "feed_id": "llamarisk", "state": "covered", "verbatim": "Research coverage expected; production build imports exact public text.", "provenance": "prototype placeholder"},
+  {"protocol_id": "lido", "feed_id": "pharos", "state": "partial", "verbatim": "Monitoring coverage to verify.", "provenance": "prototype placeholder"},
+
+  {"protocol_id": "pendle", "feed_id": "defiscan", "state": "partial", "verbatim": "Control/decentralization coverage to verify.", "provenance": "prototype placeholder"},
+  {"protocol_id": "pendle", "feed_id": "llamarisk", "state": "partial", "verbatim": "Research coverage to verify.", "provenance": "prototype placeholder"}
+]
+

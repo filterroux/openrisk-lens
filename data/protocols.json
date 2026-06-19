@@ -1,0 +1,75 @@
+[
+  {
+    "id": "aave",
+    "name": "Aave",
+    "category": "Lending",
+    "scope": "Aave v3 and v4 on Ethereum mainnet",
+    "metric": "TVL via DefiLlama",
+    "governance": "Aave Governance proposals and admin/control surface",
+    "provenance": "RFP seed list; production build must verify live rankings"
+  },
+  {
+    "id": "spark",
+    "name": "Spark",
+    "category": "Lending",
+    "scope": "SparkLend and sUSDS",
+    "metric": "TVL via DefiLlama",
+    "governance": "Sky governance and Spark protocol permissions",
+    "provenance": "RFP seed list; production build must verify live rankings"
+  },
+  {
+    "id": "morpho",
+    "name": "Morpho",
+    "category": "Lending",
+    "scope": "Core lending protocol",
+    "metric": "TVL via DefiLlama",
+    "governance": "Morpho governance and market configuration",
+    "provenance": "RFP seed list; production build must verify live rankings"
+  },
+  {
+    "id": "euler",
+    "name": "Euler",
+    "category": "Lending",
+    "scope": "Modular vault lending",
+    "metric": "TVL via DefiLlama",
+    "governance": "Euler governance and vault/controller permissions",
+    "provenance": "RFP seed list; production build must verify live rankings"
+  },
+  {
+    "id": "uniswap",
+    "name": "Uniswap",
+    "category": "DEX / AMM",
+    "scope": "Uniswap v3, v4, and UniswapX",
+    "metric": "TVL and volume",
+    "governance": "Uniswap governance and deployer/controller references",
+    "provenance": "RFP seed list; production build must verify live rankings"
+  },
+  {
+    "id": "curve",
+    "name": "Curve",
+    "category": "DEX / AMM",
+    "scope": "Stablecoin and LST AMM infrastructure",
+    "metric": "TVL via DefiLlama",
+    "governance": "Curve DAO governance and admin permissions",
+    "provenance": "RFP seed list; production build must verify live rankings"
+  },
+  {
+    "id": "lido",
+    "name": "Lido",
+    "category": "Liquid Staking",
+    "scope": "stETH and Ethereum staking protocol",
+    "metric": "TVL via DefiLlama",
+    "governance": "Lido DAO governance, oracle, and staking module controls",
+    "provenance": "RFP seed list; production build must verify live rankings"
+  },
+  {
+    "id": "pendle",
+    "name": "Pendle",
+    "category": "Yield / Vault",
+    "scope": "Yield tokenization and fixed-rate trading",
+    "metric": "TVL and volume",
+    "governance": "Pendle governance and market/admin parameters",
+    "provenance": "RFP seed list; production build must verify live rankings"
+  }
+]
+

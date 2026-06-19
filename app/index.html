@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>OpenRisk Lens</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="shell-header">
+      <div>
+        <h1>OpenRisk Lens</h1>
+        <p>Neutral Ethereum DeFi risk-intelligence aggregation without composite scoring.</p>
+      </div>
+      <nav>
+        <a href="#matrix">Matrix</a>
+        <a href="#protocols">Protocols</a>
+        <a href="#methodology">Methodology</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="status-strip" aria-label="Prototype status">
+        <div><strong>8</strong><span>seed protocols</span></div>
+        <div><strong>7</strong><span>risk feeds</span></div>
+        <div><strong>0</strong><span>composite scores</span></div>
+        <div><strong>AGPL</strong><span>planned license</span></div>
+      </section>
+
+      <section id="matrix" class="panel">
+        <div class="panel-head">
+          <div>
+            <h2>Protocol × Feed Matrix</h2>
+            <p>Coverage state is shown explicitly. Feed claims are preserved verbatim in protocol details.</p>
+          </div>
+          <div class="controls">
+            <input id="searchInput" type="search" placeholder="Filter protocols" />
+            <select id="categoryFilter">
+              <option value="">All categories</option>
+            </select>
+          </div>
+        </div>
+        <div class="matrix-wrap">
+          <table id="matrixTable"></table>
+        </div>
+      </section>
+
+      <section class="split">
+        <div id="protocols" class="panel">
+          <div class="panel-head">
+            <div>
+              <h2>Protocol Detail</h2>
+              <p id="selectedHint">Select a protocol from the matrix.</p>
+            </div>
+          </div>
+          <div id="protocolDetail" class="detail"></div>
+        </div>
+
+        <div class="panel">
+          <div class="panel-head">
+            <div>
+              <h2>Feed Registry</h2>
+              <p>Provider focus and data-access posture.</p>
+            </div>
+          </div>
+          <div id="feedRegistry" class="feed-list"></div>
+        </div>
+      </section>
+
+      <section id="methodology" class="panel">
+        <div class="panel-head">
+          <div>
+            <h2>Methodology Charter</h2>
+            <p>What this project does and deliberately does not do.</p>
+          </div>
+        </div>
+        <div class="method-grid">
+          <article>
+            <h3>Neutral Aggregation</h3>
+            <p>OpenRisk Lens aggregates feed coverage, public methodology links, and verbatim provider assessments. It does not decide which provider is correct.</p>
+          </article>
+          <article>
+            <h3>No Composite Score</h3>
+            <p>The interface avoids project-generated grades, ranks, labels, and blended scores. Any future scoring feature would require explicit charter amendment and funder approval.</p>
+          </article>
+          <article>
+            <h3>Community-Correctable Data</h3>
+            <p>Every data point carries provenance. Corrections should be submitted as pull requests with source links and reviewed in public.</p>
+          </article>
+          <article>
+            <h3>Ethereum Mainnet First</h3>
+            <p>V1 focuses on Ethereum mainnet protocols where user capital is directly at risk. Cross-chain/L2 expansion belongs in later milestones.</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
+
